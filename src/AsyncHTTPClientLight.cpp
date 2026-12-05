@@ -626,7 +626,7 @@ void AsyncHTTPClientLight::receiving() {
 	} 
 	
 	if(!response.isStream  && !response.isChunked){			//finito
-		client->stop();
+		//client->stop();
 		endclient();
 		releasePayload();
 		endhttp();
